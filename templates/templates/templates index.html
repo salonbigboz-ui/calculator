@@ -1,0 +1,30 @@
+# html
+<!DOCTYPE html>
+<html>
+<head>
+<title>الآلة الحاسبة</title>
+<style>
+body { font-family: Arial; text-align: center; margin-top: 50px; }
+input, select, button { padding: 10px; margin: 5px; font-size: 18px; }
+</style>
+</head>
+<body>
+<h1>الآلة الحاسبة 🧮</h1>
+<p> f(x,y) = النتيجة </p>
+
+<form method="post">
+<input type="number" step="any" name="x" placeholder="الرقم الأول" required>
+<select name="op">
+<option value="+">+</option>
+<option value="-">-</option>
+<option value="*">*</option>
+<option value="/">/</option>
+</select>
+<input type="number" step="any" name="y" placeholder="الرقم الثاني" required>
+<button type="submit">احسب</button>
+</form>
+
+<h2>النتيجة: {{ result }}</h2>
+
+</body>
+</html>
